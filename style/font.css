@@ -1,0 +1,47 @@
+@font-face {
+    font-family: 'gt-sectra-lite-italic';
+    src: url('../font/GT-Sectra-Display-Light-Italic.b32cf4e.woff2') format('woff2');
+    font-weight: normal;
+  font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'gt-sectra';
+    src: url('../font/GT-Sectra-Book.ea47800.woff2') format('woff2');
+    font-weight: normal;
+  font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'gt-sectra-lite';
+    src: url('../font/GT-Sectra-Display-Light.e7d95bd.woff2') format('woff2');
+    font-weight: normal;
+  font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MessinaSans-lite';
+    src: url('../font/MessinaSansWeb-Light.9b5dced.woff2') format('woff2');
+    font-weight: normal;
+  font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MessinaSans';
+    src: url('../font/MessinaSansWeb-Regular.a4bcc0e.woff2') format('woff2');
+    font-weight: normal;
+  font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MessinaSans-sb';
+    src: url('../font/MessinaSansWeb-SemiBold.ddfbdb4.woff2') format('woff2');
+    font-weight: normal;
+  font-style: normal;
+    font-display: swap;
+}

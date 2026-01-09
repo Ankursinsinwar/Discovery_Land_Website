@@ -1,0 +1,100 @@
+@import url(./font.css);
+
+
+.gallery-img {
+    width: 100%;
+    height: 65vh; 
+    overflow: hidden;
+    margin-top: 0; 
+    z-index:-1;
+}
+.text{
+    position: absolute;
+    width: 100%;
+    top: 25%;         
+    /* left: 38%;   */
+    /* right:50%;       */
+    z-index: 1;
+    color: white;
+    text-align: center;
+    font-weight: normal;
+}
+
+.text h2{
+    font-family: gt-sectra-lite-italic;
+    font-size:6rem;
+    letter-spacing: -.05em;
+}
+.gallery-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Gallery */
+.images-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    width: 100%;
+    background: #000;
+}
+
+.gallery-item {
+    background: #000;
+    text-align: center;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 270px; 
+    object-fit: cover;
+    display: block;
+    margin-bottom:3vh;
+}
+
+.gallery-item p {
+    font-family: gt-sectra;
+    color: white;
+    padding: 4vh 0;
+    margin: 0;
+    margin-bottom: 3vh;
+    font-size: 1.5rem;
+letter-spacing: -.05em;
+}
+
+
+@media screen and (max-width: 800px) and (max-height: 1000px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .gallery-img {
+    height: 50vh;
+  }
+
+  .text {
+    top: 25%;
+    padding: 0 16px;
+  }
+
+  .text h2 {
+    font-size: 3rem;
+  }
+
+  .images-container {
+    grid-template-columns: 1fr;   /* stack images */
+  }
+
+  .gallery-item img {
+    height: 220px;
+    margin-bottom: 16px;
+  }
+
+  .gallery-item p {
+    font-size: 1.2rem;
+    padding: 16px 0;
+    margin-bottom: 24px;
+  }
+
+}
