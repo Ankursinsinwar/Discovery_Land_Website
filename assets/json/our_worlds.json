@@ -1,0 +1,232 @@
+{
+    "our_worlds": [
+        {
+            "id": "1",
+            "img": "../assets/our_worlds/1760554417-astr4165.jpg",
+            "h2": "Moncayo Golf & Ocean Club",
+            "h3": "Fajardo, Puerto Rico"
+        },
+        {
+            "id": "2",
+            "img": "../assets/our_worlds/1745433311-25718_large-1500-x-1500.jpg",
+            "h2": "Territory 1889 Golf & Lake Club",
+            "h3": "Flathead Lake, Montana"
+        },
+        {
+            "id": "3",
+            "img": "../assets/our_worlds/1726232913-paesaggio_tappainer_2022-copy.jpeg",
+            "h2": "Tenuta Toscana",
+            "h3": "Tuscany, Italy"
+        },
+        {
+            "id": "4",
+            "img": "../assets/our_worlds/1749834672-binyan_hhc3121_wardvillageblocke_s020_ext_superman_final5000.jpg",
+            "h2": "Mohala",
+            "h3": "Honolulu, Hawaii"
+        },
+        {
+            "id": "5",
+            "img": "../assets/our_worlds/1742426220-horseback.jpg",
+            "h2": "Crazy Mountain Ranch",
+            "h3": "Shields Valley, Montana"
+        },
+        {
+            "id": "6",
+            "img": "../assets/our_worlds/1721142462-15507_large-1500-x-1500.jpg",
+            "h2": "Maverick Golf & Ranch Club",
+            "h3": "Fort Worth, Texas"
+        },
+        {
+            "id": "7",
+            "img": "../assets/our_worlds/1717077744-glasert_20220630sr_3213.jpg",
+            "h2": "Austin Surf Club",
+            "h3": "Austin, Texas"
+        },
+        {
+            "id": "8",
+            "img": "../assets/our_worlds/1714133620-polo_match_428.jpeg",
+            "h2": "Atlantic Fields",
+            "h3": "Hobe Sound, Florida"
+        },
+        {
+            "id": "9",
+            "img": "../assets/our_worlds/1717077616-matt6402-1.jpeg",
+            "h2": "The Hills",
+            "h3": "The Hamptons, New York"
+        },
+        {
+            "id": "10",
+            "img": "../assets/our_worlds/1714143438-gettyimages-1366370947-2.jpg",
+            "h2": "Discovery Dunes",
+            "h3": "Dubai South, United Arab Emirates"
+        },
+        {
+            "id": "11",
+            "img": "../assets/our_worlds/1714141127-beach_girl_in_white_001-1-copy.jpg",
+            "h2": "Naples Beach Club",
+            "h3": "Naples, Florida"
+        },
+        {
+            "id": "12",
+            "img": "../assets/our_worlds/1714142025-ed5eb2-2-copy.jpg",
+            "h2": "Taymouth Castle",
+            "h3": "Perthshire, Scotland"
+        },
+        {
+            "id": "13",
+            "img": "../assets/our_worlds/1714143063-hero-edited-copy.jpg",
+            "h2": "Zapotal Golf & Beach Club",
+            "h3": "Guanacaste, Costa Rica"
+        },
+        {
+            "id": "14",
+            "img": "../assets/our_worlds/1714137207-green_hill_339.jpg",
+            "h2": "North Shore Preserve",
+            "h3": "Kaua'i, Hawaii"
+        },
+        {
+            "id": "15",
+            "img": "../assets/our_worlds/1717077114-screen-shot-2023-08-30-at-3-28-49-pm-copy-2.jpeg",
+            "h2": "CostaTerra Golf & Ocean Club",
+            "h3": "Comporta, Portugal"
+        },
+        {
+            "id": "16",
+            "img": "../assets/our_worlds/1717077272-playa4-carousel.jpg",
+            "h2": "Playa Grande Golf & Ocean Club",
+            "h3": "Rio San Juan, Dominican Republic"
+        },
+        {
+            "id": "17",
+            "img": "../assets/our_worlds/1713537827-yellowstone4.jpg",
+            "h2": "Yellowstone Club",
+            "h3": "Big Sky, Montana"
+        },
+        {
+            "id": "18",
+            "img": "../assets/our_worlds/1714139116-dji_0374-copy-2.jpg",
+            "h2": "James Island",
+            "h3": "British Columbia, Canada"
+        },
+        {
+            "id": "19",
+            "img": "../assets/our_worlds/1714554796-dji_0330.jpg",
+            "h2": "Barbuda Ocean Club",
+            "h3": "Barbuda, West Indies"
+        },
+        {
+            "id": "20",
+            "img": "../assets/our_worlds/1714554873-golf_0793.jpg",
+            "h2": "Troubadour Golf & Field Club",
+            "h3": "Nashville, Tennessee"
+        },
+        {
+            "id": "21",
+            "img": "../assets/our_worlds/1714554988-vineyard-dining-with-friends-in-austin-copy.jpg",
+            "h2": "Driftwood Golf & Ranch Club",
+            "h3": "Austin, Texas"
+        },
+        {
+            "id": "22",
+            "img": "../assets/our_worlds/1714136924-chileno_landscape.jpg",
+            "h2": "Chileno Bay Golf & Beach Club",
+            "h3": "Cabo San Lucas, Mexico"
+        },
+        {
+            "id": "23",
+            "img": "../assets/our_worlds/1714136006-madison-club-golf_2023-08-29-205018_tyso-copy.jpg",
+            "h2": "The Madison Club",
+            "h3": "La Quinta, California"
+        },
+        {
+            "id": "24",
+            "img": "../assets/our_worlds/1714136352-summit7.jpg",
+            "h2": "The Summit Club",
+            "h3": "Las Vegas, Nevada"
+        },
+        {
+            "id": "25",
+            "img": "../assets/our_worlds/1714136281-hidwaway-carousel.jpg",
+            "h2": "Hideaway Golf Club",
+            "h3": "La Quinta, California"
+        },
+        {
+            "id": "26",
+            "img": "../assets/our_worlds/1714136435-estancia_sized-copy.jpg",
+            "h2": "The Estancia Club",
+            "h3": "Scottsdale, Arizona"
+        },
+        {
+            "id": "27",
+            "img": "../assets/our_worlds/1714136857-eld3-carousel_190708_150708.jpg",
+            "h2": "El Dorado Golf & Beach Club",
+            "h3": "Los Cabos, Mexico"
+        },
+        {
+            "id": "28",
+            "img": "../assets/our_worlds/1714136798-mirabel-carousel1-copy.jpg",
+            "h2": "Mirabel Golf Club",
+            "h3": "Scottsdale, Arizona"
+        },
+        {
+            "id": "29",
+            "img": "../assets/our_worlds/1714143802-barefoot-golf-at-gozzer-4.jpg",
+            "h2": "Gozzer Ranch Golf & Lake Club",
+            "h3": "Coeur d’Alene, Idaho"
+        },
+        {
+            "id": "30",
+            "img": "../assets/our_worlds/1714143986-ironhouse-carousel-copy.jpg",
+            "h2": "Iron Horse",
+            "h3": "Whitefish, Montana"
+        },
+        {
+            "id": "31",
+            "img": "../assets/our_worlds/1714141265-vaquero-carousel_190704_093940.jpg",
+            "h2": "Vaquero Golf Club",
+            "h3": "Westlake, Texas"
+        },
+        {
+            "id": "32",
+            "img": "../assets/our_worlds/1714143564-mountaintop4-carousel.jpg",
+            "h2": "Mountaintop",
+            "h3": "Cashiers, North Carolina"
+        },
+        {
+            "id": "33",
+            "img": "../assets/our_worlds/1714135551-bakers-hero.jpg",
+            "h2": "Baker's Bay Golf & Ocean Club",
+            "h3": "Great Guana Cay, Bahamas"
+        },
+        {
+            "id": "34",
+            "img": "../assets/our_worlds/1714135445-silo-ridge-golf-and-field-club.jpg",
+            "h2": "Silo Ridge Field Club",
+            "h3": "Amenia, New York"
+        },
+        {
+            "id": "35",
+            "img": "../assets/our_worlds/1714136226-dunedeck-carousel.jpg",
+            "h2": "Dune Deck",
+            "h3": "Westhampton Beach, New York"
+        },
+        {
+            "id": "36",
+            "img": "../assets/our_worlds/1714554390-cordevalle2-carousel-copy.jpg",
+            "h2": "CordeValle",
+            "h3": "Silicon Valley, California"
+        },
+        {
+            "id": "37",
+            "img": "../assets/our_worlds/1714135216-kukio-ourworlds-copy.jpg",
+            "h2": "Kūki'o Golf & Beach Club",
+            "h3": "Kohala, Hawaii"
+        },
+        {
+            "id": "38",
+            "img": "../assets/our_worlds/1714555143-screen-shot-2024-05-01-at-10-18-22-copy.jpg",
+            "h2": "Mākena Golf & Beach Club",
+            "h3": "Maui, Hawaii"
+        }
+    ]
+}
